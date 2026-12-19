@@ -556,7 +556,7 @@ export const supermarches = [
   },
   {
     nom: 'Graoucoop',
-    adresse: '11 Rue du XXe corps',
+    adresse: '124 avenue André Malraux',
     ville: 'Metz',
     departement: '57',
     pays: 'France',
@@ -565,8 +565,8 @@ export const supermarches = [
     courriel: 'info@graoucoop.fr',
     facebook: 'https://www.facebook.com/graoucoop',
     avancement: 4,
-    latitude: 49.103996,
-    longitude: 6.165329
+    latitude: 49.09989,
+    longitude: 6.18133
   },
   {
     nom: 'La Cocotte',
