@@ -564,7 +564,7 @@ export const supermarches = [
     site_web: 'https://graoucoop.fr/',
     courriel: 'info@graoucoop.fr',
     facebook: 'https://www.facebook.com/graoucoop',
-    avancement: 4,
+    avancement: 5,
     latitude: 49.09989,
     longitude: 6.18133
   },
